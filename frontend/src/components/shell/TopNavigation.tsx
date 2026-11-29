@@ -12,6 +12,8 @@ import { UserMenu } from './UserMenu';
 const MODULES: ModuleDefinition[] = [
   { id: 'personnel', label: 'Personnel', enabled: true },
   { id: 'leave', label: 'Leave', enabled: true },
+  // Biometric device setup (IP address and port, connection test, sync). ADMIN/HR only.
+  { id: 'device', label: 'Device', enabled: true, roles: ['ADMIN', 'HR'] },
   { id: 'payroll', label: 'Payroll', enabled: false },
   { id: 'system-settings', label: 'System Settings', enabled: true, roles: ['ADMIN'] },
 ];

@@ -8,6 +8,20 @@ needed** so it doesn't get missed.
 
 ---
 
+## 2026-11-29 — Device screen is back in the top menu
+
+- The **Device** screen (device list, IP address and port, connection test,
+  device info, sync) had no menu entry, since the "HR portal update" of
+  23 Sep removed it from the top bar. It is back as **Device** between
+  Leave and Payroll, for Admin and HR.
+- Adding or editing a device (its IP address and port) and restarting it
+  stays **Admin only**; HR can connect, test, sync and import users.
+
+**Action needed:** refresh the browser. To set the IP: Device > Add Device
+(or the pencil on an existing device).
+
+---
+
 ## 2026-11-27 — Device attendance sync: wrong check-in / check-out fixed
 
 - **The problem.** The real ZKTeco client can't read the device's IN/OUT
